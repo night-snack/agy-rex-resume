@@ -1,0 +1,18 @@
+{
+  "rex-resume": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./rex-resume.py",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "./rex-resume.py",
+        "timeout": 5
+      }
+    ]
+  }
+}
