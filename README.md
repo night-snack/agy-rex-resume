@@ -1,5 +1,7 @@
 # agy-rex-resume
 
+![Auto-Resume for Antigravity CLI (agy) in Rex](assets/hero.png)
+
 Zero-daemon [Program Resume Protocol (OSC 7577)](https://www.superlogical.com/rex/docs/build/program-resume) plugin for **Google Antigravity CLI (`agy`)** in [**Rex**](https://www.superlogical.com/rex/docs/what-is-rex) — giving `agy` the same automatic server-restart recovery that `pi` and Claude Code have out of the box.
 
 ## Why

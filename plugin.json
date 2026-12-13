@@ -3,6 +3,7 @@
   "displayName": "Rex Program Resume",
   "version": "1.0.0",
   "description": "Zero-daemon OSC 7577 Program Resume plugin for Antigravity CLI (agy) in Rex.",
+  "logo": "assets/logo.svg",
   "author": {
     "name": "night-snack",
     "url": "https://github.com/night-snack"
